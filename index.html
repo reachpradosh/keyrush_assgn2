@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+     <style>
+    body {
+        background-color: var(--bg);
+        color: var(--text);
+      font-family: sans-serif;
+      transition: background-color 0.3s, color 0.3s;
+    }
+
+    body.dark-mode {
+      background-color: #121212;
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body>
+<div id="typingPage">
+    <div class="headers">
+        <div class="timer">
+                <button class="btn" onclick="toggleLevels()">LEVEL</button>
+                <div id="levels" class="timer-menu">
+                    <div onclick="selectLevel(easySentences)">EASY</div>
+                    <div onclick="selectLevel(mediumSentences)">MEDIUM</div>
+                    <div onclick="selectLevel(hardSentences)">HARD</div>
+                </div></div>
+        <div class="timer">
+                <button class="btn" onclick="toggleTimerMenu()">TIMER</button>
+                <div id="timerMenu" class="timer-menu">
+                    <div onclick="selectTime(15)">15 SECONDS</div>
+                    <div onclick="selectTime(30)">30 SECONDS</div>
+                    <div onclick="selectTime(60)">1 MINUTE</div>
+                    <div onclick="selectTime(120)">2 MINUTES</div>
+        </div></div>
+                <span style="color:#E92C2C; font-size:50px">🏅💻Keyrush🧑‍💻✨</span>
+                <button class="btn" type="button" onclick="toggleTheme()">CHANGE THEME</button>
+    </div>
+    <div id="timerDisplay"></div>
+        <div class="resetting">
+        <button onclick="resetTimer()" style="display:none;" id="reset">RESET</button>
+        </div>
+    <div class="typingContainer">
+        <div id="typingText"></div>
+        <textarea id="typingInput" type="text" autocomplete="off" spellcheck="false"></textarea>
+    </div>
+</div>
+<div id="resultsPage" style="display: none;">
+    <h1>✨YOUR RESULTS✨</h1>
+
+    <p>WPM: <span id="wpm">0</span></p>
+    <p>Characters Per Minute: <span id="cp">0</span></p>
+    <p>Accuracy: <span id="accuracy">0</span>%</p>
+    <p style="font-family: 'Rajdhani', sans-serif;color: var(--final); font-size:30px;"> YOUR TYPING PERSONALITY: </p>
+    <h2 id="animal"></h2>
+    <div class="resetting">
+    <button onclick="goBack()" style="margin:35px auto;  display: flex; justify-content: center;" >GO BACK</button></div>
+</div>
+ <script src="styles.js"> </script>
+</body>
+</html>
