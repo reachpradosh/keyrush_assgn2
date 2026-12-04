@@ -1,44 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&display=swap');
-   @media (max-width: 480px) {
-
-    #resultsPage {
-        padding: 15px;
-        gap: 18px;
-    }
-
-    #resultsPage h1 {
-        font-size: 23px;
-    }
-    #typingPage {
-        padding: 12px;
-    }
-
-    #timerDisplay {
-        font-size: 30px;
-        padding: 12px 20px;
-    }
-
-    .typingContainer {
-        width: 100%;
-        min-height: 0px;
-    }
-
-    #typingText,
-    #typingInput {
-        font-size: 9px;
-        line-height: 1.8;
-    }
-
-    .btn {
-        font-size: 5px;
-        padding: 8px 12px;
-    }
-    .keyrush{
-        font-size:5px;
-    }
-}
 .headers{
     font-family: 'Orbitron', sans-serif;
     padding-top:20px;
@@ -224,4 +186,45 @@ body.dark-mode {
 }
 .keyrush{
     font-size:50px;
+}
+@media (max-width: 400px) {
+
+    #resultsPage {
+        padding: 15px;
+        gap: 18px;
+    }
+
+    #resultsPage h1 {
+        font-size: 23px;
+    }
+    #resultsPage p {
+        font-size: 20px;
+    }
+    #typingPage {
+        padding: 12px;
+    }
+
+    #timerDisplay {
+        font-size: 30px;
+        padding: 12px 20px;
+    }
+
+    #typingText,
+    #typingInput {
+        padding: 20px;
+        font-size: 18px;
+    }
+
+    .typingContainer {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .btn {
+        font-size: 13px;
+        padding: 8px 12px;
+    }
+    .keyrush{
+        font-size:25px;
+    }
 }
