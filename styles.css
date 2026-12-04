@@ -230,13 +230,13 @@ body.dark-mode {
         min-width: 0;
     }
 .btn {
-    font-size: 10px;
+    font-size: 9px;
     padding: 8px 6px;
     white-space: nowrap;
 }
 
 .keyrush {
-    font-size: 18px;
+    font-size: 13px;
     white-space: nowrap;
 }
 }
