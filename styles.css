@@ -117,7 +117,7 @@ body.dark-mode {
     border: none;
     outline: none;
     resize: none;
-    caret-color: blueviolet;
+    caret-color: transparent;
 
 }
 
@@ -171,4 +171,16 @@ body.dark-mode {
     font-size: 36px;
     color:	#10B981;
     text-align:center;
+}
+.current {
+    position: relative;
+}
+
+.current::before {
+    content: "";
+    position: absolute;
+    left: -2px;
+    top: 0;
+    height: 100%;
+    border-left: 2px solid var(--accent);
 }
