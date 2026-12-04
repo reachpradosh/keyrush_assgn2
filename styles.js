@@ -41,12 +41,8 @@
             return;//this is to ensure that only one countdown is running at a time. if a countdown is already running, then fn returns
         }
         timerInterval=setInterval(function(){//setInterval repeatedly executes a function in time we give
-            if(timeLeft<=0){
-                clearInterval(timerInterval);//clearInterval stops countdown and next line puts it back to null.
-                timerInterval=null;
-                chooseAnimal(Number(document.getElementById("wpm").textContent));//converts the number we get as text into number
-                document.getElementById("typingPage").style.display = "none";
-                document.getElementById("resultsPage").style.display = "block";
+            if (timeLeft <= 0) {
+                showResults();
                 return;
             }
             document.getElementById("reset").style.display="block";
@@ -150,6 +146,7 @@ function checkTyping(){
     let characters = document.getElementById("typingText").children;//.children gives access to individual characters
     let c=0;
     for(let i = 0; i < characters.length; i++) {
+        characters[i].classList.remove("current");
     if(i < typedText.length) {//lets say i deleted few letters, then 'i' would be lesser the typedText's length and else loop will run
         if(typedText[i] == characters[i].textContent) {
             c++;
@@ -163,6 +160,9 @@ function checkTyping(){
         characters[i].style.color = "#999999";
     }
 }
+if (typedText.length < characters.length) {
+    characters[typedText.length].classList.add("current");
+}
     let accuracy=0;
     if(typedText.length>0)
     {
@@ -171,8 +171,13 @@ function checkTyping(){
     if (typedText.length > 0) {
     updateStats(c, typedText.length, typedText);
 }
+if (typedText.length > 0 &&
+    typedText.length == characters.length &&
+    c == characters.length) {
+
+    showResults();
 }
-let cursor = document.getElementById("customCursor");
+}
 let nextChar = characters[typedText.length];
 
 if (nextChar) {
@@ -216,6 +221,16 @@ function chooseAnimal(wpm) {
     }
 }
 function goBack(){
+        resetTimer();
         document.getElementById("typingPage").style.display = "block";
         document.getElementById("resultsPage").style.display = "none";
+}
+function showResults() {
+    clearInterval(timerInterval);
+    timerInterval = null;
+
+    chooseAnimal(Number(document.getElementById("wpm").textContent));
+
+    document.getElementById("typingPage").style.display = "none";
+    document.getElementById("resultsPage").style.display = "block";
 }
