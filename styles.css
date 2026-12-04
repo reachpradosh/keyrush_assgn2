@@ -1,11 +1,49 @@
 @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&display=swap');
+   @media (max-width: 480px) {
+
+    #resultsPage {
+        padding: 15px;
+        gap: 18px;
+    }
+
+    #resultsPage h1 {
+        font-size: 23px;
+    }
+    #typingPage {
+        padding: 12px;
+    }
+
+    #timerDisplay {
+        font-size: 30px;
+        padding: 12px 20px;
+    }
+
+    .typingContainer {
+        width: 100%;
+        min-height: 0px;
+    }
+
+    #typingText,
+    #typingInput {
+        font-size: 9px;
+        line-height: 1.8;
+    }
+
+    .btn {
+        font-size: 5px;
+        padding: 8px 12px;
+    }
+    .keyrush{
+        font-size:5px;
+    }
+}
 .headers{
     font-family: 'Orbitron', sans-serif;
     padding-top:20px;
     display: grid;
-    grid-template-columns: 2fr 2fr 70% 4fr; 
+    grid-template-columns: 1fr 1fr 80% 3fr; 
     text-align:center;
     place-items:Center;
 }
@@ -183,4 +221,7 @@ body.dark-mode {
     top: 0;
     height: 100%;
     border-left: 2px solid var(--accent);
+}
+.keyrush{
+    font-size:50px;
 }
